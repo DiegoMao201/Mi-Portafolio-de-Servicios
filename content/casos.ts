@@ -18,6 +18,7 @@ export type Caso = {
   /** Solo para los casos que se pueden visitar. Un caso verificable vale
    *  mucho mas que uno que solo se cuenta: el lector comprueba en vez de creer. */
   enVivo?: { url: string; etiqueta: string };
+  app?: { url: string; etiqueta: string };
 };
 
 export const CASOS: Caso[] = [
@@ -102,6 +103,7 @@ export const CASOS: Caso[] = [
   {
     slug: 'bigotes-y-paticas',
     enVivo: { url: 'https://bigotesypaticas.com', etiqueta: 'bigotesypaticas.com' },
+    app: { url: 'https://apps.apple.com/co/app/bigotes-y-paticas-mascotas/id6853914988', etiqueta: 'Bigotes y Paticas en el App Store' },
     codigo: 'E-03',
     titulo: 'Bigotes y Paticas: retail completo',
     cliente: 'Bigotes y Paticas · Dosquebradas — empresa propia',
@@ -113,7 +115,7 @@ export const CASOS: Caso[] = [
     restriccion: 'Presupuesto y equipo de una pyme real: cada componente tenía que pagarse solo. Nada de arquitectura de startup financiada — ingeniería de negocio que factura.',
     arquitectura: [
       'Monorepo con tres aplicaciones — tienda, administración y API — compartiendo un solo modelo de datos en PostgreSQL con contextos separados para CRM, catálogo y ventas.',
-      'Portal de fidelización como aplicación web instalable (PWA): puntos por compra, referidos con recompensa en dos etapas, mascotas, citas e historial.',
+      'Portal de fidelización como aplicación web instalable (PWA): puntos por compra, referidos con recompensa en dos etapas, mascotas, citas e historial. Desde enero de 2027 también es una app de iPhone publicada en el App Store.',
       'Catálogo sincronizado automáticamente con Meta (467 productos) y SEO técnico completo: más de 1.000 URLs indexables, datos estructurados válidos y sitemap vivo.',
     ],
     resultado: [

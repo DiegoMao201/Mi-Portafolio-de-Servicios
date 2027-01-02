@@ -91,6 +91,7 @@ export default async function CasoPage({ params }: { params: Promise<{ slug: str
               Este sistema está operando ahora mismo:{' '}
               <a href={c.enVivo.url} target="_blank" rel="noopener">{c.enVivo.etiqueta}</a>.
               No hay que creerme: entra y míralo funcionando.
+              {c.app ? <> También en iPhone: <a href={c.app.url} target="_blank" rel="noopener">{c.app.etiqueta}</a>.</> : null}
             </p>
           </div>
         ) : null}
